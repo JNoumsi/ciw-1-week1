@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CIW Week1 — Semantic Article Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>CIW HTML5 — Semantic Article</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#article">Article</a></li>
+        <li><a href="#aside">Aside</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article id="article">
+      <h2>Understanding Semantic HTML</h2>
+      <p>Short intro paragraph — replace with your content.</p>
+
+      <figure>
+        <img
+          srcset="https://via.placeholder.com/400 400w,
+                  https://via.placeholder.com/800 800w,
+                  https://via.placeholder.com/1200 1200w"
+          sizes="(max-width: 600px) 100vw, 800px"
+          src="https://via.placeholder.com/800"
+          alt="Placeholder showing a sample layout"
+        />
+        <figcaption>Responsive image demo (srcset + sizes)</figcaption>
+      </figure>
+
+      <section>
+        <h3>Section title</h3>
+        <p>More demo content.</p>
+      </section>
+    </article>
+
+    <aside id="aside">
+      <h3>Related</h3>
+      <p>Short related info or links.</p>
+    </aside>
+  </main>
+
+  <footer id="contact">
+    <p>© Your Name — CIW demo. Repo: <a href="#">ciw-1-week1</a></p>
+  </footer>
+</body>
+</html>
